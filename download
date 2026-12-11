@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+agent_state.db
+agent_state.db-*
+.env
+.venv/
+venv/
+.DS_Store
